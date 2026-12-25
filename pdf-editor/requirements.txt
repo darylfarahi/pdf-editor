@@ -1,0 +1,6 @@
+PyMuPDF
+Pillow
+reportlab
+click
+PyInstaller
+PySide6

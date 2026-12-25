@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+dist/
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# PDF Editor build artifacts
+*.spec
+build/
+dist/
+Output/
+installer_script.iss
+
+# Test PDF files
+*.pdf
+!sample.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Logs
+*.log
